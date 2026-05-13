@@ -1,0 +1,2 @@
+<img width="301" height="168" alt="images" src="https://github.com/user-attachments/assets/bf63ebe0-a99e-417b-9247-ac04a9482171" />
+This product is our world famous 10 dollar face wash that allows for daily use with out itch and irriation 
